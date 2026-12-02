@@ -3,6 +3,12 @@
   <img src="assets/header-light.svg" width="100%" alt="Hi, I'm Caleb. Building as VENOM. Building ORBIT. Software Engineering at OAU. Building toward AI engineering.">
 </picture>
 
+<p align="center">
+  <a href="https://tokenaires.cc/u/CalebPiusC">
+    <img src="https://tokenaires.cc/u/CalebPiusC/badge.svg" alt="Tokenaires profile" height="24">
+  </a>
+</p>
+
 Software Engineering student at Obafemi Awolowo University, building toward AI engineering.
 
 <samp>BUILD. LEARN. EVOLVE.</samp>
